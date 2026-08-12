@@ -1,0 +1,391 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* CORPO DA PÁGINA */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f7f6f5;
+    color: #052945;
+}
+
+
+/* CABEÇALHO */
+header {
+    background-color: #052945;
+    color: #ffffff;
+    padding: 25px 20px;
+    text-align: center;
+    box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+
+header h1 {
+    font-size: 32px;
+}
+
+
+/* CONTEÚDO PRINCIPAL */
+main {
+    width: 92%;
+    max-width: 1400px;
+    margin: 35px auto;
+}
+
+
+/* FORMULÁRIO */
+.formulario {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.10);
+    margin-bottom: 30px;
+}
+
+
+.formulario h2 {
+    margin-bottom: 25px;
+    font-size: 24px;
+}
+
+
+/* CAMPOS */
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+
+label {
+    font-weight: bold;
+    margin-bottom: 7px;
+    font-size: 15px;
+}
+
+
+/* INPUTS */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #cccccc;
+    border-radius: 7px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+
+input:focus,
+select:focus,
+textarea:focus {
+    border-color: #052945;
+    box-shadow: 0 0 5px rgba(5, 41, 69, 0.3);
+}
+
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+
+/* PRIORIDADE E DATA NA MESMA LINHA */
+.linha {
+    display: flex;
+    gap: 20px;
+}
+
+
+.linha .campo {
+    flex: 1;
+}
+
+
+/* BOTÃO */
+button {
+    width: 100%;
+    background-color: #052945;
+    color: #ffffff;
+    border: none;
+    padding: 14px;
+    border-radius: 7px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+button:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+
+/* =========================
+   CONTADORES
+========================= */
+
+.contadores {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 35px;
+}
+
+
+.contador {
+    background-color: #ffffff;
+    width: 220px;
+    padding: 22px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+.contador h3 {
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+
+.contador span {
+    font-size: 35px;
+    font-weight: bold;
+}
+
+
+/* CONTADOR BAIXA */
+.contador.baixa {
+    border-top: 6px solid #4caf50;
+}
+
+
+.contador.baixa span {
+    color: #4caf50;
+}
+
+
+/* CONTADOR MÉDIA */
+.contador.media {
+    border-top: 6px solid #ffc107;
+}
+
+
+.contador.media span {
+    color: #d99e00;
+}
+
+
+/* CONTADOR ALTA */
+.contador.alta {
+    border-top: 6px solid #f44336;
+}
+
+
+.contador.alta span {
+    color: #f44336;
+}
+
+
+/* =========================
+   QUADRO DE TAREFAS
+========================= */
+
+.quadro-tarefas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+
+/* COLUNA */
+.coluna {
+    background-color: #ffffff;
+    padding: 18px;
+    border-radius: 12px;
+    min-height: 450px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+/* TÍTULOS DAS COLUNAS */
+.titulo-coluna {
+    color: #ffffff;
+    text-align: center;
+    padding: 14px;
+    border-radius: 7px;
+    margin-bottom: 20px;
+    font-size: 19px;
+}
+
+
+/* ABERTO */
+.titulo-coluna.aberto {
+    background-color: #052945;
+}
+
+
+/* EM ANDAMENTO */
+.titulo-coluna.andamento {
+    background-color: #ffc107;
+    color: #052945;
+}
+
+
+/* FINALIZADA */
+.titulo-coluna.finalizada {
+    background-color: #4caf50;
+}
+
+
+/* LISTA DOS CARDS */
+.lista-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+/* =========================
+   CARD DA TAREFA
+========================= */
+
+.card {
+    background-color: #f7f6f5;
+    padding: 18px;
+    border-radius: 8px;
+    border-left: 7px solid #052945;
+    box-shadow: 0 2px 7px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+
+/* TÍTULO */
+.card h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+    color: #052945;
+}
+
+
+/* RESPONSÁVEL, DATA E PRIORIDADE */
+.card h2 {
+    font-size: 14px;
+    margin-bottom: 7px;
+    color: #444444;
+}
+
+
+/* DESCRIÇÃO */
+.card p {
+    margin: 15px 0;
+    color: #555555;
+    line-height: 1.5;
+}
+
+
+/* CARD PRIORIDADE BAIXA */
+.card.baixa {
+    border-left-color: #4caf50;
+}
+
+
+/* CARD PRIORIDADE MÉDIA */
+.card.media {
+    border-left-color: #ffc107;
+}
+
+
+/* CARD PRIORIDADE ALTA */
+.card.alta {
+    border-left-color: #f44336;
+}
+
+
+/* AÇÕES */
+.acoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+
+.card a {
+    background-color: #052945;
+    color: #ffffff;
+    padding: 8px 10px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+
+.card a:hover {
+    opacity: 0.85;
+}
+
+
+/* =========================
+   RESPONSIVIDADE
+========================= */
+
+@media (max-width: 900px) {
+
+    .quadro-tarefas {
+        grid-template-columns: 1fr;
+    }
+
+
+    .contadores {
+        flex-direction: column;
+        align-items: center;
+    }
+
+
+    .contador {
+        width: 100%;
+    }
+}
+
+
+@media (max-width: 600px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+
+    main {
+        width: 95%;
+        margin: 20px auto;
+    }
+
+
+    .formulario {
+        padding: 20px;
+    }
+
+
+    .linha {
+        flex-direction: column;
+        gap: 0;
+    }
+}
